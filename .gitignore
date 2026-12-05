@@ -1,0 +1,13 @@
+*.swp
+*.swo
+*.swn
+*.swm
+*.log
+lib/
+build-release/
+build-debug/
+build/
+uf2/
+bin/
+docs/
+.deps/
